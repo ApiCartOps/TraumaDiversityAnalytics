@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TraumaDiversityAnalytics — Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <h1 class="brand">TraumaDiversityAnalytics</h1>
+      <nav aria-label="Primary" class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="trauma.html">Trauma</a></li>
+          <li><a href="diversity.html">Diversity</a></li>
+          <li><a href="analytics.html">Analytics</a></li>
+          <li><a href="global.html">Global Perspectives</a></li>
+          <li><a href="methodology.html">Methodology</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h2 id="hero-title">TraumaDiversityAnalytics</h2>
+      <p class="subtitle">Global Insights on Trauma, Equity, and Diversity Metrics</p>
+    </section>
+
+    <section id="overview" class="card-section" aria-labelledby="overview-title">
+      <h3 id="overview-title">Executive Overview</h3>
+      <p>TraumaDiversityAnalytics is an institutional research portal presenting illustrative indicators on trauma burden, equity, and social inclusion. Content is presented for research and policy reference; datasets are placeholders for demonstration and citation is indicated where applicable.</p>
+    </section>
+
+    <section id="indicators" class="cards" aria-labelledby="indicators-title">
+      <h3 id="indicators-title">Key Global Indicators</h3>
+      <div class="card-grid">
+        <div class="data-card" id="card-trauma">
+          <h4>Global Trauma Rate</h4>
+          <p class="stat" id="global-trauma">—</p>
+          <p class="muted">per 100,000 population</p>
+        </div>
+        <div class="data-card" id="card-diversity">
+          <h4>Global Diversity Index</h4>
+          <p class="stat" id="global-diversity">—</p>
+          <p class="muted">0–1 scale</p>
+        </div>
+        <div class="data-card" id="card-acceptance">
+          <h4>Average Regional Acceptance Score</h4>
+          <p class="stat" id="global-acceptance">—</p>
+          <p class="muted">0–100</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="region-comparison" class="chart-section" aria-labelledby="region-title">
+      <h3 id="region-title">Region Comparison</h3>
+      <canvas id="regionBarChart" aria-label="Trauma rate by region" role="img"></canvas>
+    </section>
+
+    <section id="highlights" class="card-section" aria-labelledby="highlights-title">
+      <h3 id="highlights-title">Global Highlights</h3>
+      <ul>
+        <li>Illustrative trends show variation in trauma burden by region and association with diversity indicators.</li>
+        <li>Data cards present high-level measures for rapid comparison for policy audiences.</li>
+      </ul>
+    </section>
+
+    <section class="citation muted" aria-label="Citation">
+      <p>[Data Source: Global Health Surveillance Database, 2025 – Placeholder]</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p><a href="https://github.com/ApiCartOps/TraumaDiversityAnalytics">Repository: TraumaDiversityAnalytics</a></p>
+      <p class="muted">Institutional-style disclaimer: Data presented are illustrative and for demonstration only.</p>
+      <p>&copy; <span id="year"></span> TraumaDiversityAnalytics</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

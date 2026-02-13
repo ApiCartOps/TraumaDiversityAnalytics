@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Trauma — TraumaDiversityAnalytics</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">TraumaDiversityAnalytics</h1>
+      <nav aria-label="Primary" class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="trauma.html">Trauma</a></li>
+          <li><a href="diversity.html">Diversity</a></li>
+          <li><a href="analytics.html">Analytics</a></li>
+          <li><a href="global.html">Global Perspectives</a></li>
+          <li><a href="methodology.html">Methodology</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h2>Trauma: Definition and Scope</h2>
+    <section>
+      <h3>Definition and Scope of Trauma</h3>
+      <p>Trauma encompasses physical injuries and psychological sequelae resulting from acute events. This section summarizes scope, measurement approaches, and policy relevance.</p>
+    </section>
+
+    <section>
+      <h3>Global Burden of Injury</h3>
+      <p>Global burden is presented as rates per 100,000 population with regional disaggregation.</p>
+      <canvas id="traumaBar" aria-label="Trauma rate by region" role="img"></canvas>
+    </section>
+
+    <section>
+      <h3>Demographic Disparities in Trauma Outcomes</h3>
+      <p>Where available, datasets are stratified by age, sex, and socioeconomic indicators to inform targeted interventions.</p>
+    </section>
+
+    <section>
+      <h3>Injury Severity Distribution</h3>
+      <p>Severity categories provide context for service planning and resource allocation.</p>
+      <canvas id="severityPie" aria-label="Injury severity distribution" role="img"></canvas>
+    </section>
+
+    <section class="citation muted">
+      <p>"Trauma-related incidents account for an estimated X% of preventable mortality globally."</p>
+      <p>[Source: Placeholder Public Health Dataset]</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="https://github.com/ApiCartOps/TraumaDiversityAnalytics">Repository</a></p>
+      <p class="muted">Data are illustrative; citation placeholders indicate source fields.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

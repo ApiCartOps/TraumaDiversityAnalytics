@@ -1,0 +1,11 @@
+{
+  "regions": [
+    {"name":"India","trauma_rate":230},
+    {"name":"North America","trauma_rate":145},
+    {"name":"South America","trauma_rate":190},
+    {"name":"Europe","trauma_rate":120},
+    {"name":"Asia","trauma_rate":210},
+    {"name":"Australia","trauma_rate":95}
+  ],
+  "severity_distribution": {"Mild":50, "Moderate":30, "Severe":20}
+}

@@ -1,0 +1,10 @@
+{
+  "regions": [
+    {"name":"India","diversity_index":0.64,"acceptance_score":70},
+    {"name":"North America","diversity_index":0.72,"acceptance_score":78},
+    {"name":"South America","diversity_index":0.58,"acceptance_score":65},
+    {"name":"Europe","diversity_index":0.69,"acceptance_score":75},
+    {"name":"Asia","diversity_index":0.55,"acceptance_score":62},
+    {"name":"Australia","diversity_index":0.71,"acceptance_score":80}
+  ]
+}
