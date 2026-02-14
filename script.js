@@ -18,6 +18,12 @@ function setYear(){
 
 function safeNumber(v,dec=0){return typeof v==='number'? v.toFixed(dec):'—'}
 
+// Chart.js global defaults to match site typography and color (light Figma theme)
+if (window.Chart){
+  Chart.defaults.font.family = 'Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial';
+  Chart.defaults.color = '#102a43';
+}
+
 async function renderIndex(){
   const indicators = await loadJSON('global-indicators.json');
   const regional = await loadJSON(repoRoot+'data/regional-comparison.json');
@@ -125,4 +131,15 @@ document.addEventListener('DOMContentLoaded',()=>{
   renderDiversity();
   renderAnalytics();
   renderGlobalMiniCharts();
+
+  // mobile nav toggle (added for responsive header)
+  const navToggle = document.querySelector('.nav-toggle');
+  const mainNav = document.querySelector('.main-nav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click',()=>{
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!expanded));
+      mainNav.classList.toggle('open');
+    });
+  }
 });
